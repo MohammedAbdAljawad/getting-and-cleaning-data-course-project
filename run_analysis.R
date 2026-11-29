@@ -127,3 +127,5 @@ cat("Project completed successfully!\n")
 cat("Combined dataset:", dim(combined_data), "\n")
 cat("Final tidy dataset:", dim(tidy_data), "\n")
 cat("Output file: tidy_data.txt\n")
+
+# Reproducible generation is also automated through GitHub Actions.
